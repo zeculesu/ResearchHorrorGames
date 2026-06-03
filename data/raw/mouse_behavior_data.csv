@@ -1,0 +1,76 @@
+participant_id,event_type,game_title,mouse_speed,mouse_acceleration,click_frequency,hover_time,trajectory_complexity,button_presses
+1,scare_event,Resident Evil 2 Remake,125.3,45.2,18.5,2.1,0.85,7
+1,atmospheric_tension,Resident Evil 2 Remake,89.7,23.1,12.3,3.4,0.62,4
+1,threat_pursuit,Resident Evil 2 Remake,142.1,52.8,22.7,1.8,0.91,9
+1,visual_aversion,Resident Evil 2 Remake,115.6,38.9,16.2,2.7,0.78,6
+1,resource_vulnerability,Resident Evil 2 Remake,98.4,28.7,14.1,3.1,0.68,5
+2,scare_event,Resident Evil 2 Remake,118.9,41.5,17.8,2.3,0.82,6
+2,atmospheric_tension,Resident Evil 2 Remake,85.2,21.8,11.9,3.6,0.59,3
+2,threat_pursuit,Resident Evil 2 Remake,138.7,50.3,21.4,1.9,0.89,8
+2,visual_aversion,Resident Evil 2 Remake,112.3,36.4,15.8,2.9,0.75,5
+2,resource_vulnerability,Resident Evil 2 Remake,94.1,26.9,13.7,3.3,0.65,4
+3,scare_event,Outlast,122.4,43.7,18.2,2.2,0.84,7
+3,atmospheric_tension,Outlast,87.6,22.4,12.1,3.5,0.61,4
+3,threat_pursuit,Outlast,140.9,51.6,22.1,1.7,0.90,9
+3,visual_aversion,Outlast,114.8,37.8,16.0,2.8,0.77,6
+3,resource_vulnerability,Outlast,96.5,27.5,13.9,3.2,0.67,5
+4,scare_event,Amnesia: The Bunker,120.1,42.3,18.0,2.1,0.83,7
+4,atmospheric_tension,Amnesia: The Bunker,86.9,22.1,12.0,3.4,0.60,4
+4,threat_pursuit,Amnesia: The Bunker,139.5,51.2,21.8,1.8,0.89,8
+4,visual_aversion,Amnesia: The Bunker,113.7,37.2,15.9,2.7,0.76,6
+4,resource_vulnerability,Amnesia: The Bunker,95.3,27.1,13.8,3.1,0.66,5
+5,scare_event,Dead Space 3,123.8,44.1,18.4,2.0,0.86,8
+5,atmospheric_tension,Dead Space 3,88.3,22.8,12.2,3.3,0.63,4
+5,threat_pursuit,Dead Space 3,141.2,52.1,22.3,1.9,0.91,9
+5,visual_aversion,Dead Space 3,116.2,38.3,16.1,2.6,0.79,6
+5,resource_vulnerability,Dead Space 3,97.8,27.8,14.0,3.0,0.69,5
+6,scare_event,Resident Evil 2 Remake,125.3,45.2,18.5,2.1,0.85,7
+6,atmospheric_tension,Resident Evil 2 Remake,89.7,23.1,12.3,3.4,0.62,4
+6,threat_pursuit,Resident Evil 2 Remake,142.1,52.8,22.7,1.8,0.91,9
+6,visual_aversion,Resident Evil 2 Remake,115.6,38.9,16.2,2.7,0.78,6
+6,resource_vulnerability,Resident Evil 2 Remake,98.4,28.7,14.1,3.1,0.68,5
+7,scare_event,Outlast,122.4,43.7,18.2,2.2,0.84,7
+7,atmospheric_tension,Outlast,87.6,22.4,12.1,3.5,0.61,4
+7,threat_pursuit,Outlast,140.9,51.6,22.1,1.7,0.90,9
+7,visual_aversion,Outlast,114.8,37.8,16.0,2.8,0.77,6
+7,resource_vulnerability,Outlast,96.5,27.5,13.9,3.2,0.67,5
+8,scare_event,Amnesia: The Bunker,120.1,42.3,18.0,2.1,0.83,7
+8,atmospheric_tension,Amnesia: The Bunker,86.9,22.1,12.0,3.4,0.60,4
+8,threat_pursuit,Amnesia: The Bunker,139.5,51.2,21.8,1.8,0.89,8
+8,visual_aversion,Amnesia: The Bunker,113.7,37.2,15.9,2.7,0.76,6
+8,resource_vulnerability,Amnesia: The Bunker,95.3,27.1,13.8,3.1,0.66,5
+9,scare_event,Dead Space 3,123.8,44.1,18.4,2.0,0.86,8
+9,atmospheric_tension,Dead Space 3,88.3,22.8,12.2,3.3,0.63,4
+9,threat_pursuit,Dead Space 3,141.2,52.1,22.3,1.9,0.91,9
+9,visual_aversion,Dead Space 3,116.2,38.3,16.1,2.6,0.79,6
+9,resource_vulnerability,Dead Space 3,97.8,27.8,14.0,3.0,0.69,5
+10,scare_event,Resident Evil 2 Remake,125.3,45.2,18.5,2.1,0.85,7
+10,atmospheric_tension,Resident Evil 2 Remake,89.7,23.1,12.3,3.4,0.62,4
+10,threat_pursuit,Resident Evil 2 Remake,142.1,52.8,22.7,1.8,0.91,9
+10,visual_aversion,Resident Evil 2 Remake,115.6,38.9,16.2,2.7,0.78,6
+10,resource_vulnerability,Resident Evil 2 Remake,98.4,28.7,14.1,3.1,0.68,5
+11,scare_event,Outlast,122.4,43.7,18.2,2.2,0.84,7
+11,atmospheric_tension,Outlast,87.6,22.4,12.1,3.5,0.61,4
+11,threat_pursuit,Outlast,140.9,51.6,22.1,1.7,0.90,9
+11,visual_aversion,Outlast,114.8,37.8,16.0,2.8,0.77,6
+11,resource_vulnerability,Outlast,96.5,27.5,13.9,3.2,0.67,5
+12,scare_event,Amnesia: The Bunker,120.1,42.3,18.0,2.1,0.83,7
+12,atmospheric_tension,Amnesia: The Bunker,86.9,22.1,12.0,3.4,0.60,4
+12,threat_pursuit,Amnesia: The Bunker,139.5,51.2,21.8,1.8,0.89,8
+12,visual_aversion,Amnesia: The Bunker,113.7,37.2,15.9,2.7,0.76,6
+12,resource_vulnerability,Amnesia: The Bunker,95.3,27.1,13.8,3.1,0.66,5
+13,scare_event,Dead Space 3,123.8,44.1,18.4,2.0,0.86,8
+13,atmospheric_tension,Dead Space 3,88.3,22.8,12.2,3.3,0.63,4
+13,threat_pursuit,Dead Space 3,141.2,52.1,22.3,1.9,0.91,9
+13,visual_aversion,Dead Space 3,116.2,38.3,16.1,2.6,0.79,6
+13,resource_vulnerability,Dead Space 3,97.8,27.8,14.0,3.0,0.69,5
+14,scare_event,Resident Evil 2 Remake,125.3,45.2,18.5,2.1,0.85,7
+14,atmospheric_tension,Resident Evil 2 Remake,89.7,23.1,12.3,3.4,0.62,4
+14,threat_pursuit,Resident Evil 2 Remake,142.1,52.8,22.7,1.8,0.91,9
+14,visual_aversion,Resident Evil 2 Remake,115.6,38.9,16.2,2.7,0.78,6
+14,resource_vulnerability,Resident Evil 2 Remake,98.4,28.7,14.1,3.1,0.68,5
+15,scare_event,Outlast,122.4,43.7,18.2,2.2,0.84,7
+15,atmospheric_tension,Outlast,87.6,22.4,12.1,3.5,0.61,4
+15,threat_pursuit,Outlast,140.9,51.6,22.1,1.7,0.90,9
+15,visual_aversion,Outlast,114.8,37.8,16.0,2.8,0.77,6
+15,resource_vulnerability,Outlast,96.5,27.5,13.9,3.2,0.67,5

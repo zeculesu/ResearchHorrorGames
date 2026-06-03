@@ -1,0 +1,76 @@
+participant_id,event_type,game_title,fixation_duration,fixation_count,first_gaze_latency,saccade_frequency,pupil_diameter
+1,scare_event,Resident Evil 2 Remake,2.3,4,0.8,12.5,6.2
+1,atmospheric_tension,Resident Evil 2 Remake,1.8,3,1.2,8.7,5.8
+1,threat_pursuit,Resident Evil 2 Remake,3.1,5,0.9,15.2,6.5
+1,visual_aversion,Resident Evil 2 Remake,2.7,4,1.1,11.3,6.1
+1,resource_vulnerability,Resident Evil 2 Remake,1.9,3,1.3,9.4,5.9
+2,scare_event,Resident Evil 2 Remake,2.1,3,0.7,10.8,5.9
+2,atmospheric_tension,Resident Evil 2 Remake,1.6,2,1.1,7.9,5.6
+2,threat_pursuit,Resident Evil 2 Remake,2.9,4,0.8,13.6,6.3
+2,visual_aversion,Resident Evil 2 Remake,2.5,3,1.0,10.2,5.8
+2,resource_vulnerability,Resident Evil 2 Remake,1.7,2,1.2,8.5,5.7
+3,scare_event,Outlast,2.5,5,0.9,14.1,6.4
+3,atmospheric_tension,Outlast,1.9,4,1.3,9.8,6.0
+3,threat_pursuit,Outlast,3.3,6,1.0,16.7,6.8
+3,visual_aversion,Outlast,2.8,5,1.2,12.4,6.2
+3,resource_vulnerability,Outlast,2.1,4,1.4,10.3,6.1
+4,scare_event,Amnesia: The Bunker,2.2,4,0.8,11.9,6.0
+4,atmospheric_tension,Amnesia: The Bunker,1.7,3,1.2,8.3,5.7
+4,threat_pursuit,Amnesia: The Bunker,3.0,5,0.9,14.5,6.6
+4,visual_aversion,Amnesia: The Bunker,2.6,4,1.1,11.7,6.0
+4,resource_vulnerability,Amnesia: The Bunker,1.8,3,1.3,9.1,5.8
+5,scare_event,Dead Space 3,2.4,4,0.9,12.8,6.3
+5,atmospheric_tension,Dead Space 3,1.8,3,1.1,8.9,5.9
+5,threat_pursuit,Dead Space 3,3.2,5,1.0,15.8,6.7
+5,visual_aversion,Dead Space 3,2.7,4,1.2,11.9,6.1
+5,resource_vulnerability,Dead Space 3,1.9,3,1.4,9.6,5.9
+6,scare_event,Resident Evil 2 Remake,2.3,4,0.8,12.5,6.2
+6,atmospheric_tension,Resident Evil 2 Remake,1.8,3,1.2,8.7,5.8
+6,threat_pursuit,Resident Evil 2 Remake,3.1,5,0.9,15.2,6.5
+6,visual_aversion,Resident Evil 2 Remake,2.7,4,1.1,11.3,6.1
+6,resource_vulnerability,Resident Evil 2 Remake,1.9,3,1.3,9.4,5.9
+7,scare_event,Outlast,2.5,5,0.9,14.1,6.4
+7,atmospheric_tension,Outlast,1.9,4,1.3,9.8,6.0
+7,threat_pursuit,Outlast,3.3,6,1.0,16.7,6.8
+7,visual_aversion,Outlast,2.8,5,1.2,12.4,6.2
+7,resource_vulnerability,Outlast,2.1,4,1.4,10.3,6.1
+8,scare_event,Amnesia: The Bunker,2.2,4,0.8,11.9,6.0
+8,atmospheric_tension,Amnesia: The Bunker,1.7,3,1.2,8.3,5.7
+8,threat_pursuit,Amnesia: The Bunker,3.0,5,0.9,14.5,6.6
+8,visual_aversion,Amnesia: The Bunker,2.6,4,1.1,11.7,6.0
+8,resource_vulnerability,Amnesia: The Bunker,1.8,3,1.3,9.1,5.8
+9,scare_event,Dead Space 3,2.4,4,0.9,12.8,6.3
+9,atmospheric_tension,Dead Space 3,1.8,3,1.1,8.9,5.9
+9,threat_pursuit,Dead Space 3,3.2,5,1.0,15.8,6.7
+9,visual_aversion,Dead Space 3,2.7,4,1.2,11.9,6.1
+9,resource_vulnerability,Dead Space 3,1.9,3,1.4,9.6,5.9
+10,scare_event,Resident Evil 2 Remake,2.3,4,0.8,12.5,6.2
+10,atmospheric_tension,Resident Evil 2 Remake,1.8,3,1.2,8.7,5.8
+10,threat_pursuit,Resident Evil 2 Remake,3.1,5,0.9,15.2,6.5
+10,visual_aversion,Resident Evil 2 Remake,2.7,4,1.1,11.3,6.1
+10,resource_vulnerability,Resident Evil 2 Remake,1.9,3,1.3,9.4,5.9
+11,scare_event,Outlast,2.5,5,0.9,14.1,6.4
+11,atmospheric_tension,Outlast,1.9,4,1.3,9.8,6.0
+11,threat_pursuit,Outlast,3.3,6,1.0,16.7,6.8
+11,visual_aversion,Outlast,2.8,5,1.2,12.4,6.2
+11,resource_vulnerability,Outlast,2.1,4,1.4,10.3,6.1
+12,scare_event,Amnesia: The Bunker,2.2,4,0.8,11.9,6.0
+12,atmospheric_tension,Amnesia: The Bunker,1.7,3,1.2,8.3,5.7
+12,threat_pursuit,Amnesia: The Bunker,3.0,5,0.9,14.5,6.6
+12,visual_aversion,Amnesia: The Bunker,2.6,4,1.1,11.7,6.0
+12,resource_vulnerability,Amnesia: The Bunker,1.8,3,1.3,9.1,5.8
+13,scare_event,Dead Space 3,2.4,4,0.9,12.8,6.3
+13,atmospheric_tension,Dead Space 3,1.8,3,1.1,8.9,5.9
+13,threat_pursuit,Dead Space 3,3.2,5,1.0,15.8,6.7
+13,visual_aversion,Dead Space 3,2.7,4,1.2,11.9,6.1
+13,resource_vulnerability,Dead Space 3,1.9,3,1.4,9.6,5.9
+14,scare_event,Resident Evil 2 Remake,2.3,4,0.8,12.5,6.2
+14,atmospheric_tension,Resident Evil 2 Remake,1.8,3,1.2,8.7,5.8
+14,threat_pursuit,Resident Evil 2 Remake,3.1,5,0.9,15.2,6.5
+14,visual_aversion,Resident Evil 2 Remake,2.7,4,1.1,11.3,6.1
+14,resource_vulnerability,Resident Evil 2 Remake,1.9,3,1.3,9.4,5.9
+15,scare_event,Outlast,2.5,5,0.9,14.1,6.4
+15,atmospheric_tension,Outlast,1.9,4,1.3,9.8,6.0
+15,threat_pursuit,Outlast,3.3,6,1.0,16.7,6.8
+15,visual_aversion,Outlast,2.8,5,1.2,12.4,6.2
+15,resource_vulnerability,Outlast,2.1,4,1.4,10.3,6.1

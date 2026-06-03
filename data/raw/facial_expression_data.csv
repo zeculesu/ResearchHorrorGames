@@ -1,0 +1,76 @@
+participant_id,event_type,game_title,anger,fear,surprise,disgust,happiness,sadness,neutral,confidence_score
+1,scare_event,Resident Evil 2 Remake,0.1,0.8,0.05,0.03,0.02,0.0,0.0,0.92
+1,atmospheric_tension,Resident Evil 2 Remake,0.05,0.6,0.03,0.02,0.01,0.05,0.24,0.85
+1,threat_pursuit,Resident Evil 2 Remake,0.2,0.75,0.02,0.04,0.01,0.0,0.0,0.88
+1,visual_aversion,Resident Evil 2 Remake,0.3,0.65,0.01,0.08,0.01,0.0,0.0,0.91
+1,resource_vulnerability,Resident Evil 2 Remake,0.1,0.55,0.02,0.03,0.01,0.05,0.24,0.82
+2,scare_event,Resident Evil 2 Remake,0.08,0.75,0.04,0.02,0.03,0.0,0.0,0.89
+2,atmospheric_tension,Resident Evil 2 Remake,0.03,0.55,0.02,0.01,0.01,0.03,0.3,0.81
+2,threat_pursuit,Resident Evil 2 Remake,0.15,0.7,0.01,0.03,0.02,0.0,0.0,0.86
+2,visual_aversion,Resident Evil 2 Remake,0.25,0.6,0.01,0.06,0.01,0.0,0.0,0.88
+2,resource_vulnerability,Resident Evil 2 Remake,0.09,0.5,0.02,0.02,0.01,0.04,0.28,0.80
+3,scare_event,Outlast,0.12,0.85,0.03,0.04,0.02,0.0,0.0,0.94
+3,atmospheric_tension,Outlast,0.06,0.65,0.02,0.03,0.01,0.04,0.2,0.87
+3,threat_pursuit,Outlast,0.18,0.78,0.01,0.05,0.01,0.0,0.0,0.90
+3,visual_aversion,Outlast,0.28,0.68,0.01,0.07,0.01,0.0,0.0,0.92
+3,resource_vulnerability,Outlast,0.11,0.58,0.02,0.03,0.01,0.05,0.23,0.84
+4,scare_event,Amnesia: The Bunker,0.1,0.8,0.04,0.03,0.02,0.0,0.0,0.91
+4,atmospheric_tension,Amnesia: The Bunker,0.05,0.6,0.03,0.02,0.01,0.05,0.25,0.86
+4,threat_pursuit,Amnesia: The Bunker,0.16,0.72,0.02,0.04,0.01,0.0,0.0,0.89
+4,visual_aversion,Amnesia: The Bunker,0.25,0.65,0.01,0.06,0.01,0.0,0.0,0.90
+4,resource_vulnerability,Amnesia: The Bunker,0.09,0.55,0.02,0.03,0.01,0.04,0.27,0.83
+5,scare_event,Dead Space 3,0.11,0.82,0.03,0.03,0.02,0.0,0.0,0.93
+5,atmospheric_tension,Dead Space 3,0.04,0.62,0.02,0.02,0.01,0.04,0.23,0.85
+5,threat_pursuit,Dead Space 3,0.17,0.76,0.01,0.04,0.01,0.0,0.0,0.88
+5,visual_aversion,Dead Space 3,0.26,0.67,0.01,0.07,0.01,0.0,0.0,0.91
+5,resource_vulnerability,Dead Space 3,0.1,0.57,0.02,0.03,0.01,0.05,0.25,0.82
+6,scare_event,Resident Evil 2 Remake,0.1,0.8,0.05,0.03,0.02,0.0,0.0,0.92
+6,atmospheric_tension,Resident Evil 2 Remake,0.05,0.6,0.03,0.02,0.01,0.05,0.24,0.85
+6,threat_pursuit,Resident Evil 2 Remake,0.2,0.75,0.02,0.04,0.01,0.0,0.0,0.88
+6,visual_aversion,Resident Evil 2 Remake,0.3,0.65,0.01,0.08,0.01,0.0,0.0,0.91
+6,resource_vulnerability,Resident Evil 2 Remake,0.1,0.55,0.02,0.03,0.01,0.05,0.24,0.82
+7,scare_event,Outlast,0.12,0.85,0.03,0.04,0.02,0.0,0.0,0.94
+7,atmospheric_tension,Outlast,0.06,0.65,0.02,0.03,0.01,0.04,0.2,0.87
+7,threat_pursuit,Outlast,0.18,0.78,0.01,0.05,0.01,0.0,0.0,0.90
+7,visual_aversion,Outlast,0.28,0.68,0.01,0.07,0.01,0.0,0.0,0.92
+7,resource_vulnerability,Outlast,0.11,0.58,0.02,0.03,0.01,0.05,0.23,0.84
+8,scare_event,Amnesia: The Bunker,0.1,0.8,0.04,0.03,0.02,0.0,0.0,0.91
+8,atmospheric_tension,Amnesia: The Bunker,0.05,0.6,0.03,0.02,0.01,0.05,0.25,0.86
+8,threat_pursuit,Amnesia: The Bunker,0.16,0.72,0.02,0.04,0.01,0.0,0.0,0.89
+8,visual_aversion,Amnesia: The Bunker,0.25,0.65,0.01,0.06,0.01,0.0,0.0,0.90
+8,resource_vulnerability,Amnesia: The Bunker,0.09,0.55,0.02,0.03,0.01,0.04,0.27,0.83
+9,scare_event,Dead Space 3,0.11,0.82,0.03,0.03,0.02,0.0,0.0,0.93
+9,atmospheric_tension,Dead Space 3,0.04,0.62,0.02,0.02,0.01,0.04,0.23,0.85
+9,threat_pursuit,Dead Space 3,0.17,0.76,0.01,0.04,0.01,0.0,0.0,0.88
+9,visual_aversion,Dead Space 3,0.26,0.67,0.01,0.07,0.01,0.0,0.0,0.91
+9,resource_vulnerability,Dead Space 3,0.1,0.57,0.02,0.03,0.01,0.05,0.25,0.82
+10,scare_event,Resident Evil 2 Remake,0.1,0.8,0.05,0.03,0.02,0.0,0.0,0.92
+10,atmospheric_tension,Resident Evil 2 Remake,0.05,0.6,0.03,0.02,0.01,0.05,0.24,0.85
+10,threat_pursuit,Resident Evil 2 Remake,0.2,0.75,0.02,0.04,0.01,0.0,0.0,0.88
+10,visual_aversion,Resident Evil 2 Remake,0.3,0.65,0.01,0.08,0.01,0.0,0.0,0.91
+10,resource_vulnerability,Resident Evil 2 Remake,0.1,0.55,0.02,0.03,0.01,0.05,0.24,0.82
+11,scare_event,Outlast,0.12,0.85,0.03,0.04,0.02,0.0,0.0,0.94
+11,atmospheric_tension,Outlast,0.06,0.65,0.02,0.03,0.01,0.04,0.2,0.87
+11,threat_pursuit,Outlast,0.18,0.78,0.01,0.05,0.01,0.0,0.0,0.90
+11,visual_aversion,Outlast,0.28,0.68,0.01,0.07,0.01,0.0,0.0,0.92
+11,resource_vulnerability,Outlast,0.11,0.58,0.02,0.03,0.01,0.05,0.23,0.84
+12,scare_event,Amnesia: The Bunker,0.1,0.8,0.04,0.03,0.02,0.0,0.0,0.91
+12,atmospheric_tension,Amnesia: The Bunker,0.05,0.6,0.03,0.02,0.01,0.05,0.25,0.86
+12,threat_pursuit,Amnesia: The Bunker,0.16,0.72,0.02,0.04,0.01,0.0,0.0,0.89
+12,visual_aversion,Amnesia: The Bunker,0.25,0.65,0.01,0.06,0.01,0.0,0.0,0.90
+12,resource_vulnerability,Amnesia: The Bunker,0.09,0.55,0.02,0.03,0.01,0.04,0.27,0.83
+13,scare_event,Dead Space 3,0.11,0.82,0.03,0.03,0.02,0.0,0.0,0.93
+13,atmospheric_tension,Dead Space 3,0.04,0.62,0.02,0.02,0.01,0.04,0.23,0.85
+13,threat_pursuit,Dead Space 3,0.17,0.76,0.01,0.04,0.01,0.0,0.0,0.88
+13,visual_aversion,Dead Space 3,0.26,0.67,0.01,0.07,0.01,0.0,0.0,0.91
+13,resource_vulnerability,Dead Space 3,0.1,0.57,0.02,0.03,0.01,0.05,0.25,0.82
+14,scare_event,Resident Evil 2 Remake,0.1,0.8,0.05,0.03,0.02,0.0,0.0,0.92
+14,atmospheric_tension,Resident Evil 2 Remake,0.05,0.6,0.03,0.02,0.01,0.05,0.24,0.85
+14,threat_pursuit,Resident Evil 2 Remake,0.2,0.75,0.02,0.04,0.01,0.0,0.0,0.88
+14,visual_aversion,Resident Evil 2 Remake,0.3,0.65,0.01,0.08,0.01,0.0,0.0,0.91
+14,resource_vulnerability,Resident Evil 2 Remake,0.1,0.55,0.02,0.03,0.01,0.05,0.24,0.82
+15,scare_event,Outlast,0.12,0.85,0.03,0.04,0.02,0.0,0.0,0.94
+15,atmospheric_tension,Outlast,0.06,0.65,0.02,0.03,0.01,0.04,0.2,0.87
+15,threat_pursuit,Outlast,0.18,0.78,0.01,0.05,0.01,0.0,0.0,0.90
+15,visual_aversion,Outlast,0.28,0.68,0.01,0.07,0.01,0.0,0.0,0.92
+15,resource_vulnerability,Outlast,0.11,0.58,0.02,0.03,0.01,0.05,0.23,0.84

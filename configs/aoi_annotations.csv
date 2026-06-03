@@ -1,0 +1,26 @@
+participant_id,game_title,event_type,start_time,end_time,aoi_name,x_min,y_min,x_max,y_max,screen_width,screen_height
+1,Resident Evil 2 Remake,scare_event,12.0,18.5,threat_region,840,280,1260,760,1920,1080
+1,Resident Evil 2 Remake,atmospheric_tension,34.0,45.0,threat_region,710,220,1150,690,1920,1080
+1,Resident Evil 2 Remake,threat_pursuit,61.0,75.0,threat_region,960,250,1500,840,1920,1080
+1,Resident Evil 2 Remake,visual_aversion,96.0,108.0,threat_region,580,260,1130,820,1920,1080
+1,Resident Evil 2 Remake,resource_vulnerability,129.0,142.0,threat_region,1180,360,1600,760,1920,1080
+2,Outlast,scare_event,15.0,21.0,threat_region,820,300,1280,790,1920,1080
+2,Outlast,atmospheric_tension,42.0,54.0,threat_region,650,210,1100,680,1920,1080
+2,Outlast,threat_pursuit,78.0,91.0,threat_region,980,220,1530,830,1920,1080
+2,Outlast,visual_aversion,112.0,124.0,threat_region,560,260,1180,820,1920,1080
+2,Outlast,resource_vulnerability,151.0,164.0,threat_region,1160,340,1620,780,1920,1080
+3,Amnesia: The Bunker,scare_event,18.0,23.5,threat_region,830,290,1250,760,1920,1080
+3,Amnesia: The Bunker,atmospheric_tension,48.0,62.0,threat_region,700,230,1140,700,1920,1080
+3,Amnesia: The Bunker,threat_pursuit,86.0,101.0,threat_region,950,250,1510,850,1920,1080
+3,Amnesia: The Bunker,visual_aversion,130.0,143.0,threat_region,600,250,1160,820,1920,1080
+3,Amnesia: The Bunker,resource_vulnerability,172.0,188.0,threat_region,1150,350,1600,780,1920,1080
+4,Dead Space 3,scare_event,13.0,19.0,threat_region,850,280,1300,780,1920,1080
+4,Dead Space 3,atmospheric_tension,39.0,51.0,threat_region,690,210,1120,680,1920,1080
+4,Dead Space 3,threat_pursuit,70.0,86.0,threat_region,960,250,1500,840,1920,1080
+4,Dead Space 3,visual_aversion,118.0,132.0,threat_region,570,270,1160,830,1920,1080
+4,Dead Space 3,resource_vulnerability,158.0,172.0,threat_region,1170,350,1600,780,1920,1080
+5,Resident Evil 2 Remake,scare_event,10.0,16.0,threat_region,845,285,1265,765,1920,1080
+5,Resident Evil 2 Remake,atmospheric_tension,31.0,43.0,threat_region,715,220,1160,690,1920,1080
+5,Resident Evil 2 Remake,threat_pursuit,58.0,72.0,threat_region,970,250,1510,840,1920,1080
+5,Resident Evil 2 Remake,visual_aversion,92.0,105.0,threat_region,590,260,1140,820,1920,1080
+5,Resident Evil 2 Remake,resource_vulnerability,124.0,139.0,threat_region,1180,360,1610,760,1920,1080

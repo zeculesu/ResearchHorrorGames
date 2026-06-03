@@ -1,0 +1,8 @@
+# Optional dependencies for scripts that collect features from OBS video files.
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+pymovements>=0.26.0
+tensorflow>=2.12.0
+
+# The classic GazeTracking library used in the methodology is usually installed from GitHub:
+# pip install git+https://github.com/antoinelame/GazeTracking.git
